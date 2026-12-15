@@ -1,0 +1,11 @@
+{
+  "is_enabled": true,
+  "is_force_update": false,
+  "min_version_code": 1,
+  "badge_text": "اطلاعیه ویژه",
+  "title": "عضویت در کانال تلگرام StreamFlow",
+  "message": "برای دریافت جدیدترین نسخه‌ها، آموزش‌ها و اطلاع از امکانات جدید همین حالا در کانال تلگرام ما عضو شوید!",
+  "action_button_text": "عضویت در کانال",
+  "action_url": "https://t.me/radin_dev",
+  "dismiss_button_text": "بستن"
+}
