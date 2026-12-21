@@ -1,0 +1,20 @@
+{
+  "maintenance": false,
+  "maintenance_message": "سرور DaniFlix در حال بروزرسانی است، لطفاً چند دقیقه دیگر تلاش کنید.",
+  "force_update": false,
+  "min_version_code": 1,
+  "latest_version_code": 1,
+  "update_title": "نسخه جدید DaniFlix آماده است",
+  "update_message": "برای دریافت قابلیت‌های جدید و رفع باگ‌ها، اپ را بروزرسانی کنید.",
+  "update_url": "https://radinmaghsoodi.ir/daniflix",
+  "promo": {
+    "enabled": false,
+    "badge_text": "اطلاعیه ویژه",
+    "title": "عضویت در کانال تلگرام DaniFlix",
+    "message": "برای دریافت آخرین نسخه‌ها، لینک‌ها و اطلاع از امکانات جدید همین حالا در کانال تلگرام ما عضو شوید.",
+    "action_button_text": "عضویت در کانال",
+    "action_url": "https://t.me/radin_developer",
+    "dismiss_button_text": "بستن",
+    "placement": "HOME_TOP"
+  }
+}
