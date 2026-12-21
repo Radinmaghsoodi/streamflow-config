@@ -7,6 +7,7 @@
   "update_title": "نسخه جدید DaniFlix آماده است",
   "update_message": "برای دریافت قابلیت‌های جدید و رفع باگ‌ها، اپ را بروزرسانی کنید.",
   "update_url": "https://radinmaghsoodi.ir/daniflix",
+  "embed_base_url": "https://vidsrc.mov/embed/movie/",
   "promo": {
     "enabled": false,
     "badge_text": "اطلاعیه ویژه",
